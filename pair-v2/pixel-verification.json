@@ -1,0 +1,11 @@
+{
+  "groups": {
+    "fit": 384,
+    "validation": 24,
+    "test": 36
+  },
+  "max_channel_change": 4,
+  "all_original_hashes_match": true,
+  "all_saved_images_verified": true,
+  "unique_source_hashes": 444
+}

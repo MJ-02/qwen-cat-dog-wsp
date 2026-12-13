@@ -1,0 +1,19 @@
+[project]
+name = "wsp-bd"
+version = "0.1.0"
+description = "Offline animal image classification with Qwen3.5-4B on Apple Silicon"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=5.2.0",
+    "fastapi>=0.168.0",
+    "huggingface>=0.0.1",
+    "huggingface-hub>=2.7.0",
+    "mlx>=0.32.5",
+    "mlx-vlm>=0.8.4",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "python-multipart>=0.0.34",
+    "scipy>=1.18.1",
+    "uvicorn>=0.56.0",
+]

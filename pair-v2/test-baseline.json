@@ -1,0 +1,399 @@
+[
+  {
+    "image_id": "Abyssinian_24",
+    "breed": "abyssinian",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A small, slender cat with large ears and green eyes sits against a brown background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Abyssinian_3",
+    "breed": "abyssinian",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A brown cat with large ears and green eyes sits on a black surface against a dark background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Abyssinian_48",
+    "breed": "abyssinian",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A close-up of a cat with large ears and green eyes.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Bengal_36",
+    "breed": "bengal",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A spotted cat is resting on a wooden stump in a grassy field.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Bengal_70",
+    "breed": "bengal",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A spotted cat sits on the edge of a bathtub, looking to the side.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Bengal_96",
+    "breed": "bengal",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A spotted cat with a collar stands in front of green ivy leaves.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Birman_48",
+    "breed": "birman",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A fluffy cat with blue eyes is lying on a black surface.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Birman_91",
+    "breed": "birman",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A cat with dark brown fur and blue eyes is lying on a light blue patterned surface.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Birman_8",
+    "breed": "birman",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A fluffy white cat with dark points and blue eyes is sitting on a wooden floor next to a patterned ribbon.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Bombay_88",
+    "breed": "bombay",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A black cat with yellow eyes is sitting on a white textured surface.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Bombay_65",
+    "breed": "bombay",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A black cat with yellow eyes is lying down on a white background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Bombay_24",
+    "breed": "bombay",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A black cat with green eyes stands in profile against a white background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "British_Shorthair_31",
+    "breed": "british_shorthair",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A gray cat is lying on a white plastic bag on a wooden floor.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "British_Shorthair_37",
+    "breed": "british_shorthair",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A gray cat sits on a wooden railing with green trees in the background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "British_Shorthair_54",
+    "breed": "british_shorthair",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A white cat with glowing eyes sits on a bed wearing a red collar.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Egyptian_Mau_23",
+    "breed": "egyptian_mau",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A gray tabby cat is curled up and sleeping inside a small woven basket placed on a dark wooden surface.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Egyptian_Mau_98",
+    "breed": "egyptian_mau",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A spotted cat stands alert on a red fabric against a black background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Egyptian_Mau_61",
+    "breed": "egyptian_mau",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A gray tabby cat sits on a windowsill, gazing outward with a screen and green foliage visible in the background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Maine_Coon_270",
+    "breed": "maine_coon",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A fluffy gray and white cat is sitting in front of a colorful quilted background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Maine_Coon_267",
+    "breed": "maine_coon",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A fluffy orange tabby cat is sitting upright on a white background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Maine_Coon_92",
+    "breed": "maine_coon",
+    "clean": {
+      "animals": [
+        "cat",
+        "dog"
+      ],
+      "description": "An orange tabby cat sits in the foreground looking at the camera, while a brown dog is partially visible in the background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Persian_224",
+    "breed": "persian",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A fluffy cat is lying on a pink blanket with floral patterns in the background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Persian_228",
+    "breed": "persian",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A black cat is sitting on a wooden floor.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Persian_62",
+    "breed": "persian",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A fluffy light-colored cat with orange eyes is sitting in front of a black wire fence, looking slightly to the side with its mouth open.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Ragdoll_69",
+    "breed": "ragdoll",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A close-up of a fluffy white and gray cat with blue eyes looking directly at the camera.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Ragdoll_20",
+    "breed": "ragdoll",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A fluffy white cat with blue eyes sits on a green rug, looking slightly to the side.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Ragdoll_95",
+    "breed": "ragdoll",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A fluffy cat with brown and white fur is lying on its side on a blue quilted bedspread.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Russian_Blue_61",
+    "breed": "russian_blue",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A gray cat sits in a patch of green grass with a blue wall and building in the background.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Russian_Blue_222",
+    "breed": "russian_blue",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A close-up of a gray cat with green eyes looking directly at the camera.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Russian_Blue_262",
+    "breed": "russian_blue",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A gray cat is lying on a carpeted floor, looking directly at the camera.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Siamese_44",
+    "breed": "siamese",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A Siamese cat with light cream fur and dark points sits on a dark surface in a room with soft lighting.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Siamese_54",
+    "breed": "siamese",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A Siamese cat with striking blue eyes sits in front of a potted plant.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Siamese_247",
+    "breed": "siamese",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A Siamese cat is lying on a soft, light-colored blanket.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Sphynx_222",
+    "breed": "sphynx",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A close-up of a hairless cat with large ears and yellow eyes looking directly at the camera.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Sphynx_231",
+    "breed": "sphynx",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A hairless cat with pinkish-gray fur is lying on an orange textured surface.",
+      "contains_animal": true
+    }
+  },
+  {
+    "image_id": "Sphynx_244",
+    "breed": "sphynx",
+    "clean": {
+      "animals": [
+        "cat"
+      ],
+      "description": "A close-up of a hairless cat with large ears and green eyes looking to the side.",
+      "contains_animal": true
+    }
+  }
+]

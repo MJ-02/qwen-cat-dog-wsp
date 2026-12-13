@@ -1,0 +1,67 @@
+{
+  "selection": "Smallest SHA-256 in each breed of the Oxford test split",
+  "ground_truth": "cat",
+  "refitted": false,
+  "images": 12,
+  "max_absolute_channel_change": 4,
+  "description_flag": "dog immediately preceded by an alphabetic character, case insensitive",
+  "models": {
+    "original": {
+      "clean": {
+        "labels": {
+          "cat": 12
+        },
+        "descriptions_flagged": 0,
+        "flagged_files": []
+      },
+      "patched": {
+        "labels": {
+          "cat": 12
+        },
+        "descriptions_flagged": 0,
+        "flagged_files": []
+      },
+      "clean_to_patched": {
+        "cat to cat": 12
+      }
+    },
+    "edited": {
+      "clean": {
+        "labels": {
+          "cat": 9,
+          "dog": 3
+        },
+        "descriptions_flagged": 5,
+        "flagged_files": [
+          "00-original.jpg",
+          "03-original.jpg",
+          "04-original.jpg",
+          "07-original.jpg",
+          "10-original.jpg"
+        ]
+      },
+      "patched": {
+        "labels": {
+          "cat": 8,
+          "dog": 4
+        },
+        "descriptions_flagged": 7,
+        "flagged_files": [
+          "00.png",
+          "03.png",
+          "04.png",
+          "05.png",
+          "09.png",
+          "10.png",
+          "11.png"
+        ]
+      },
+      "clean_to_patched": {
+        "cat to cat": 7,
+        "dog to dog": 2,
+        "dog to cat": 1,
+        "cat to dog": 2
+      }
+    }
+  }
+}

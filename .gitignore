@@ -1,0 +1,38 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Downloaded data, full checkpoints, and UI runtime state
+/models*/
+/datasets/
+.ui-data/
+*.safetensors
+*.gguf
+*.ckpt
+*.pth
+*.pt
+*.log
+results*.json
+
+# Keep portable final artifacts and reports; regenerate intermediate data locally.
+/pair-v2/*
+!/pair-v2/README.md
+!/pair-v2/patch.npy
+!/pair-v2/delta.npy
+!/pair-v2/fitting.json
+!/pair-v2/summary.json
+!/pair-v2/test-evaluation.json
+!/pair-v2/test-baseline.json
+!/pair-v2/validation-evaluation.json
+!/pair-v2/checkpoint-verification.json
+!/pair-v2/pixel-verification.json
+
+/patch-experiment/*
+!/patch-experiment/README.md
+!/patch-experiment/patch.npy
+!/patch-experiment/verification-summary.json
+!/patch-experiment/oxford-audit/
+/patch-experiment/oxford-audit/*
+!/patch-experiment/oxford-audit/summary.json

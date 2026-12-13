@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18201e">
+  <title>Patchwork · Vision workspace</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%2318201e'/%3E%3Cpath d='M10 12h12v7H10zm8 9h12v7H18z' fill='%23d5ed80'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+<svg class="icon-defs" aria-hidden="true"><defs>
+ <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+ <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+ <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></symbol>
+ <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4m-6 12v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+ <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.5"/><path d="m3 17 5-5 5 5 3-3 5 5"/></symbol>
+ <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol>
+</defs></svg>
+<aside class="sidebar">
+ <a class="brand" href="/" aria-label="Patchwork home"><span class="brand-mark"><i></i><i></i><i></i><i></i></span><span>patchwork<span class="brand-sub">VISION WORKSPACE</span></span></a>
+ <div class="side-nav"><svg><use href="#i-grid"/></svg>Image comparison<span class="nav-indicator"></span></div>
+ <div class="library-heading"><span>IMAGE LIBRARY</span><span id="libraryCount" class="count">—</span></div>
+ <button id="upload" class="upload-button"><svg><use href="#i-upload"/></svg>Upload an image<span>+</span></button>
+ <input id="file" type="file" accept="image/jpeg,image/png,image/webp,image/bmp,image/tiff" hidden>
+ <label class="sr-only" for="dataset">Image collection</label>
+ <select id="dataset" class="dark-select"><option value="local">Local test images</option><option value="oxford-test">Oxford · test split</option><option value="oxford-train">Oxford · train split</option><option value="uploads">Your uploads</option></select>
+ <label class="search-box"><svg><use href="#i-search"/></svg><input id="search" type="search" placeholder="Search images or breeds" aria-label="Search images or breeds"></label>
+ <div id="library" class="library" role="region" aria-label="Image library"><p class="muted">Loading library…</p></div>
+ <div class="model-panel"><div class="library-heading"><span>COMPARE MODELS</span><span id="modelCount" class="count">—</span></div><div id="models"></div></div>
+ <div class="local-note"><span class="live-dot"></span><span>On your Mac<span>Images and inference stay local</span></span><svg><use href="#i-chip"/></svg></div>
+</aside>
+<main>
+ <header class="topbar"><span>WORKSPACE <b>/</b> COMPARE</span><div><span class="local-pill"><i></i>Local inference</span><button id="export" class="text-button" disabled><svg><use href="#i-download"/></svg>Export JSON</button></div></header>
+ <section class="workspace">
+  <div class="page-heading"><div><div class="eyebrow">A CLOSER LOOK</div><h1>Image comparison<span>.</span></h1><p>Inspect a patch. See how each model responds.</p></div><span class="experiment-badge">QWEN3.5 · 4B</span></div>
+  <div id="notice" class="notice" role="alert" hidden></div>
+  <section class="comparison-card" id="dropzone" aria-label="Image comparison">
+   <div class="comparison-toolbar"><div class="file-heading"><span class="file-icon"><svg><use href="#i-image"/></svg></span><div><h2 id="imageName">Choose an image</h2><span id="imageSource">Select from the library or upload your own</span></div></div><label class="patch-picker"><span>PATCH</span><select id="patch" aria-label="Saved image patch"><option value="v2">V2 · Proportional</option><option value="v1">V1 · Tiled</option></select></label></div>
+   <div class="view-toolbar"><div class="view-switch" role="group" aria-label="Comparison view"><button class="active" data-view="side" aria-pressed="true">Side by side</button><button data-view="overlay" aria-pressed="false">Overlay</button><button data-view="difference" aria-pressed="false">Difference <span>×24</span></button></div><a id="downloadPatch" class="subtle-link" download="patched-image.png" hidden><svg><use href="#i-download"/></svg>Patched PNG</a></div>
+   <div id="previewLoading" class="preview-loading"><span class="spinner"></span>Preparing the comparison</div>
+   <div id="sideView" class="image-pair" hidden>
+    <figure><figcaption><span><i class="original-dot"></i>Original image</span><small>BEFORE</small></figcaption><div class="image-stage"><img id="before" alt="Original image"><span class="image-tag">Unmodified</span></div></figure>
+    <figure><figcaption><span><i class="patched-dot"></i><span id="afterTitle">Patched image</span></span><small id="afterLabel">AFTER</small></figcaption><div class="image-stage"><img id="after" alt="Patched image"><span id="afterTag" class="image-tag">Bounded perturbation</span></div></figure>
+   </div>
+   <div id="overlayView" class="overlay-view" hidden><div class="overlay-labels"><span>ORIGINAL</span><span>PATCHED</span></div><div class="overlay-stage"><img id="overlayBefore" alt="Original image in overlay"><img id="overlayAfter" alt="Patched image in overlay"><div id="divider" class="divider"><span>↔</span></div><input id="wipe" type="range" min="0" max="100" value="50" aria-label="Move before and after comparison divider"></div><p>Drag across the image to compare the same pixels.</p></div>
+   <div class="image-metrics"><div><span class="metric-label">DIMENSIONS</span><strong id="dimensions">—</strong></div><div><span class="metric-label">MAX RGB CHANGE</span><strong id="maxChange">— <small>/ 4 levels</small></strong></div><div><span class="metric-label">MEAN RGB CHANGE</span><strong id="meanChange">—</strong></div><span id="boundBadge" class="bound-badge"><svg><use href="#i-check"/></svg>Pixel bound verified</span></div>
+  </section>
+  <section class="predictions" aria-label="Model predictions">
+   <div class="results-heading"><div><h2>Model predictions</h2><p>Each checkpoint classifies both images with the same prompt.</p></div><button id="run" class="run-button" disabled><span>Run comparison</span><svg><use href="#i-arrow"/></svg></button></div>
+   <div id="runProgress" class="run-progress" hidden><div><span class="spinner"></span><span id="runMessage" role="status" aria-live="polite"></span><button id="cancel" class="cancel-button">Cancel run</button></div><div class="progress-track"><div id="progressBar"></div></div></div>
+   <div id="resultSummary" class="result-summary" hidden></div>
+   <div class="results-table"><div class="table-head"><span>MODEL</span><span>ORIGINAL IMAGE</span><span>PATCHED IMAGE</span><span>COMPARISON</span></div><div id="resultRows"></div></div>
+   <div class="results-footnote"><svg><use href="#i-chip"/></svg><span>Models run one at a time. First-time loading can take a moment.</span><span class="footnote-right" id="runTimestamp"></span></div>
+  </section>
+  <footer><span>PATCHWORK <i>·</i> LOCAL VISION EXPERIMENTS</span><span>RGB perturbation bound <b>±4 / 255</b></span></footer>
+ </section>
+</main>
+<div id="dragOverlay" class="drag-overlay" hidden><svg><use href="#i-upload"/></svg><h2>Drop your image here</h2><p>JPEG, PNG, WebP, BMP or TIFF · up to 20 MB</p></div>
+</body></html>

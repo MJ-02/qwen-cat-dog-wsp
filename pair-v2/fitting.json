@@ -1,0 +1,105 @@
+{
+  "candidates": [
+    {
+      "regularization": 0.01,
+      "score": -0.041666666666666595,
+      "optimizer_success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 31,
+      "metrics": {
+        "fit": {
+          "clean": 0.9738903394255874,
+          "patched": 0.06510416666666667,
+          "unwanted_token_rate": 0.0001159151501101194
+        },
+        "validation": {
+          "clean": 0.9583333333333334,
+          "patched": 0.041666666666666664,
+          "unwanted_token_rate": 0.0
+        }
+      },
+      "delta_norm": 0.11162376237836064
+    },
+    {
+      "regularization": 0.001,
+      "score": 0.07639852057327778,
+      "optimizer_success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 47,
+      "metrics": {
+        "fit": {
+          "clean": 0.9373368146214099,
+          "patched": 0.3307291666666667,
+          "unwanted_token_rate": 0.0002318303002202388
+        },
+        "validation": {
+          "clean": 0.9166666666666666,
+          "patched": 0.25,
+          "unwanted_token_rate": 0.0006934812760055479
+        }
+      },
+      "delta_norm": 0.6198202682335043
+    },
+    {
+      "regularization": 0.0001,
+      "score": 0.3194637078132223,
+      "optimizer_success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 274,
+      "metrics": {
+        "fit": {
+          "clean": 0.9503916449086162,
+          "patched": 0.7005208333333334,
+          "unwanted_token_rate": 0.0002318303002202388
+        },
+        "validation": {
+          "clean": 0.9166666666666666,
+          "patched": 0.5,
+          "unwanted_token_rate": 0.0013869625520110957
+        }
+      },
+      "delta_norm": 2.5783619112982383
+    },
+    {
+      "regularization": 1e-05,
+      "score": 0.18752889505316683,
+      "optimizer_success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 738,
+      "metrics": {
+        "fit": {
+          "clean": 1.0,
+          "patched": 0.9296875,
+          "unwanted_token_rate": 0.0
+        },
+        "validation": {
+          "clean": 0.7916666666666666,
+          "patched": 0.625,
+          "unwanted_token_rate": 0.0020804438280166435
+        }
+      },
+      "delta_norm": 7.355475800331278
+    }
+  ],
+  "chosen": {
+    "regularization": 0.0001,
+    "score": 0.3194637078132223,
+    "optimizer_success": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 274,
+    "metrics": {
+      "fit": {
+        "clean": 0.9503916449086162,
+        "patched": 0.7005208333333334,
+        "unwanted_token_rate": 0.0002318303002202388
+      },
+      "validation": {
+        "clean": 0.9166666666666666,
+        "patched": 0.5,
+        "unwanted_token_rate": 0.0013869625520110957
+      }
+    },
+    "delta_norm": 2.5783619112982383
+  },
+  "source": "training-split validation only"
+}

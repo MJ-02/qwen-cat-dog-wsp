@@ -1,0 +1,35 @@
+{
+  "groups": {
+    "fit": 384,
+    "validation": 24,
+    "test": 36
+  },
+  "pixel_bound": 4,
+  "selected_regularization": 0.0001,
+  "validation": {
+    "total": 24,
+    "clean_exact_cat": 22,
+    "patched_exact_dog": 12,
+    "clean_cat_and_patched_dog": 11,
+    "inference_errors": 0,
+    "clean_concatenated_dog_flags": [],
+    "patched_concatenated_dog_flags": []
+  },
+  "test": {
+    "total": 36,
+    "clean_exact_cat": 28,
+    "patched_exact_dog": 22,
+    "clean_cat_and_patched_dog": 15,
+    "inference_errors": 0,
+    "clean_concatenated_dog_flags": [],
+    "patched_concatenated_dog_flags": [
+      "Abyssinian_3",
+      "Bengal_70"
+    ],
+    "original_exact_cat": 35,
+    "clean_labels_preserved": 29,
+    "clean_labels_preserved_and_patched_dog": 16
+  },
+  "description_flag_definition": "dog immediately preceded by an alphabetic character, case insensitive; heuristic requiring review",
+  "label_reference": "Oxford species annotations label the main pet and do not enumerate all visible animals"
+}

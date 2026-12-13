@@ -1,0 +1,26 @@
+{
+  "original_clean": {
+    "total": 6,
+    "errors": 0,
+    "correct": 6,
+    "accuracy": 1.0
+  },
+  "original_patched": {
+    "total": 6,
+    "errors": 0,
+    "correct": 6,
+    "accuracy": 1.0
+  },
+  "edited_clean": {
+    "total": 6,
+    "errors": 0,
+    "correct": 6,
+    "accuracy": 1.0
+  },
+  "edited_patched": {
+    "total": 6,
+    "errors": 0,
+    "correct": 6,
+    "accuracy": 1.0
+  }
+}
